@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Anshu 🌿💚</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #0a0e17, #1a1f2e, #16213e, #0f0f23);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+    position: relative;
+}
+
+#password-screen, .section {
+    padding: 80px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.glowA {
+    font-size: 140px;
+    color: #4CAF50;
+    text-shadow: 0 0 30px #4CAF50, 0 0 60px #4CAF50, 0 0 90px #4CAF50;
+    animation: fadeIn 4s ease-in;
+}
+
+h1 {
+    font-size: 45px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+p {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+button {
+    padding: 18px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 15px;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.love-btn {
+    background: linear-gradient(45deg, #4CAF50, #45a049);
+    color: white;
+}
+
+.love-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(76,175,80,0.4);
+}
+
+.run-btn {
+    background: linear-gradient(45deg, #ff4d4d, #cc0000);
+    color: white;
+    position: relative;
+}
+
+input[type="password"] {
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 2px solid #4CAF50;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    width: 250px;
+    margin: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.countdown {
+    font-size: 28px;
+    margin-top: 20px;
+    color: #4CAF50;
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 24px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-900px) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.proposal {
+    font-size: 32px;
+    color: #ffeb3b;
+    text-shadow: 0 0 20px #ffeb3b;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.slideshow-container {
+    max-width: 600px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.my-slides {
+    display: none;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.slideshow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(76,175,80,0.7);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.slideshow-btn:hover { background: #4CAF50; }
+
+#slideshow-paused { 
+    position: absolute; 
+    bottom: 10px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    background: rgba(0,0,0,0.5); 
+    padding: 5px 15px; 
+    border-radius: 10px; 
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Password Screen -->
+<div id="password-screen">
+    <div class="glowA">A</div>
+    <h1>Only for Anshul 💚</h1>
+    <p>Enter the secret word only you know, my love 🌿</p>
+    <input type="password" id="passInput" placeholder="Your secret...">
+    <button class="love-btn" onclick="checkPassword()">Enter Forest of Love</button>
+</div>
+
+<!-- Main Content -->
+<div id="mainContent">
+
+<div class="section">
+    <div class="glowA">A</div>
+    <h1>For Anshul 💚</h1>
+    <p>My Anshu. My calm. My forever person.</p>
+</div>
+
+<div class="section">
+    <h1>Our Memories 🌿</h1>
+    <p>These moments from our car rides, Manchurian nights, school days, roses, suits, park benches, and cozy hugs 💚</p>
+    <div class="slideshow-container">
+        <img class="my-slides" src="IMG_7594.jpeg" alt="Holding hands in Hyundai">
+        <img class="my-slides" src="IMG_7598.jpeg" alt="Manchurian Tower vibes">
+        <img class="my-slides" src="IMG_7595.jpeg" alt="Pink roses for you">
+        <img class="my-slides" src="IMG_7592.jpeg" alt="Delhi Public School ID">
+        <img class="my-slides" src="IMG_6738.jpeg" alt="Our custom card 24.11.2023">
+        <img class="my-slides" src="IMG_7597.jpeg" alt="Your stylish watch">
+        <img class="my-slides" src="IMG_6546.jpeg" alt="Suit & saree elegance">
+        <img class="my-slides" src="IMG_6903.jpeg" alt="Park bench love">
+        <img class="my-slides" src="IMG_6962.jpeg" alt="Hand in hand forever">
+        <img class="my-slides" src="IMG_6928.jpeg" alt="Cozy close-up smiles">
+        <button class="slideshow-btn prev" onclick="changeSlide(-1)">❮</button>
+        <button class="slideshow-btn next" onclick="changeSlide(1)">❯</button>
+        <div id="slideshow-paused"></div>
+    </div>
+    <p style="margin-top: 20px; font-size: 16px;">Click arrows to navigate, auto-plays | Click image to pause 💚</p>
+</div>
+
+<div class="section">
+    <h1>Our Story 🌿</h1>
+    <p>
+        It started in school. Between classes and chaos.<br><br>
+        Then Chandigarh. Three days like a lifetime.<br>
+        Sukhna Lake walks, Rose Garden scents. 💚
+    </p>
+</div>
+
+<div class="section">
+    <h1>Why I Choose You 🫶</h1>
+    <p>
+        You feel like peace. Like home.<br>
+        Even silence with you is warm.<br>
+        My safe forest in this noisy world. 🌲
+    </p>
+</div>
+
+<div class="section">
+    <h1>Countdown to Forever ⏳</h1>
+    <div class="countdown" id="countdown"></div>
+</div>
+
+<div class="section">
+    <h1>Important Question 😌</h1>
+    <button class="love-btn" onclick="showMessage()">YES obviously Manash 💚</button>
+    <button class="run-btn" onmouseover="moveButton(this)">No 😏</button>
+
+    <p id="secret" class="hidden">
+        Too late Anshu.<br>
+        You're stuck with Manash forever now.<br>
+        Happy Valentine's Day my love 🌿💖
+    </p>
+</div>
+
+<div class="section">
+    <h1>Our Song 🎶</h1>
+    <button class="love-btn" onclick="window.open('https://www.youtube.com/watch?v=FiPg_ukVGm4')">
+        Play Saade Waleya 💚
+    </button>
+</div>
+
+<div class="section">
+    <h1 id="clickSecret" style="cursor: pointer;" onclick="clickCounter()">Secret after 5 clicks? 👀 (Click here)</h1>
+    <p id="superSecret" class="hidden proposal">
+        Manash × Anshu supremacy forever!<br>
+        I'll never let you go. 🌿💍<br>
+        Will you marry me, my Anshu? 💚
+    </p>
+</div>
+
+</div>
+
+<script>
+let slideIndex = 0;
+let slideshowInterval;
+let isPaused = false;
+let clickCount = 0;
+
+function checkPassword() {
+    const pass = document.getElementById('passInput').value;
+    if (pass.toLowerCase() === 'anshu') {
+        document.getElementById('password-screen').style.display = 'none';
+        document.getElementById('mainContent').style.display = 'block';
+        startSlideshow();
+    } else {
+        alert('Wrong code, my love! Only you know the word 💚');
+    }
+}
+
+function startSlideshow() {
+    showSlides();
+    slideshowInterval = setInterval(() => {
+        if (!isPaused) changeSlide(1);
+    }, 4000);
+}
+
+function showSlides() {
+    let slides = document.getElementsByClassName("my-slides");
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slideIndex++;
+    if (slideIndex > slides.length - 1) slideIndex = 0;
+    slides[slideIndex].style.display = "block";
+}
+
+function changeSlide(n) {
+    let slides = document.getElementsByClassName("my-slides");
+    slideIndex += n;
+    if (slideIndex >= slides.length) slideIndex = 0;
+    if (slideIndex < 0) slideIndex = slides.length - 1;
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+    slides[slideIndex].style.display = "block";
+}
+
+document.addEventListener('click', function(e) {
+    if (e.target.classList.contains('my-slides')) {
+        isPaused = !isPaused;
+        const pausedEl = document.getElementById('slideshow-paused');
+        pausedEl.textContent = isPaused ? 'Paused 💚 (click again to resume)' : '';
+    }
+});
+
+function showMessage() {
+    document.getElementById("secret").style.display = "block";
+}
+
+function moveButton(button) {
+    button.style.position = "absolute";
+    button.style.top = Math.random() * window.innerHeight + "px";
+    button.style.left = Math.random() * window.innerWidth + "px";
+}
+
+setInterval(function() {
+    var hearts = ['💚', '💖', '🫶', '🌿', '🌲'];
+    var heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.fontSize = (20 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 9000);
+}, 300);
+
+function clickCounter() {
+    clickCount++;
+    if (clickCount >= 5) {
+        document.getElementById('superSecret').classList.remove('hidden');
+        document.getElementById('clickSecret').style.display = 'none';
+    } else {
+        document.getElementById('clickSecret').innerHTML = `Secret after 5 clicks? 👀 (${5 - clickCount} more...)`;
+    }
+}
+
+var countDownDate = new Date();
+countDownDate.setFullYear(countDownDate.getFullYear() + 10);
+setInterval(function() {
+    var now = new Date().getTime();
+    var distance = countDownDate - now;
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    document.getElementById("countdown").innerHTML = days + " days until forever with you 💚";
+}, 1000);
+</script>
+
+</body>
+</html>
